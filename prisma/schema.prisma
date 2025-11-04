@@ -17,7 +17,7 @@ model User {
   updatedAt DateTime @updatedAt
 
   // pivot table
-  roles     Role[]   @relation("UserRoles")
+  roles Role[] @relation("UserRoles")
 }
 
 model Role {
@@ -27,13 +27,13 @@ model Role {
   updatedAt DateTime @updatedAt
 
   // pivot table
-  users     User[]   @relation("UserRoles")
+  users       User[]       @relation("UserRoles")
   permissions Permission[] @relation("RolePermissions")
 }
 
 model Permission {
-  id String @id @default(cuid())
-  name String @unique
+  id        String   @id @default(cuid())
+  name      String   @unique
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 
