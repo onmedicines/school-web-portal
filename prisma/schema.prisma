@@ -9,10 +9,21 @@ datasource db {
 }
 
 model User {
-  id        String   @id @default(cuid())
-  name      String
-  email     String   @unique
-  password  String
+  id       String @id @default(cuid())
+  name     String
+  email    String @unique
+  number String @unique
+  password String
+  
+  addressLine1 String
+  addressLine2 String?
+  city         String
+  state        String
+  zipCode   String
+  country      String
+
+  attributes Json
+
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 
