@@ -1,0 +1,46 @@
+# ==============================
+# Node / NPM
+# ==============================
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ==============================
+# Build artifacts
+# ==============================
+dist
+coverage
+*.tsbuildinfo
+
+# ==============================
+# Environment / Secrets
+# ==============================
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+*.pem
+*.key
+
+# ==============================
+# Docker / CI / System files
+# ==============================
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+
+# ==============================
+# Git / Editor / OS junk
+# ==============================
+.git
+.gitignore
+.gitattributes
+.idea
+.vscode
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
