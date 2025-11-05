@@ -10,7 +10,7 @@ app.use(cors()); // not configured yet, use src/config/cors.ts to configure
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
-app.get("/api", router);
+app.use("/api", router);
 
 app.listen(process.env.PORT, () =>
   console.log(`server running on port ${process.env.PORT}`)
